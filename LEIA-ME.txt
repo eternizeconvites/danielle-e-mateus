@@ -1,0 +1,5 @@
+DANIELLE & MATEUS — RECEPÇÃO
+Abra index.html no navegador. Para publicar, envie todos os arquivos para a hospedagem.
+Pix: QR original em pix.jpg; o código Copia e Cola foi extraído do QR e seu CRC validado. Confirme os dados do destinatário no aplicativo bancário antes de publicar.
+No bloco CONFIG, preencha mapsUrl com o ponto oficial, se disponível.
+Data: 13/02/2027, às 11h. Presente somente via Pix. Sem formulário. Recepção com churrasco, sem cerimônia no local.
